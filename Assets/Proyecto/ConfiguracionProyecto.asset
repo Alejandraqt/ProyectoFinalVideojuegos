@@ -1,0 +1,169 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 200893d37b1179641bdd60cb81605b1c, type: 3}
+  m_Name: ConfiguracionProyecto
+  m_EditorClassIdentifier: Assembly-CSharp-Editor::Proyecto.EditorTools.ProjectBuildConfig
+  playerModel: {fileID: 6766536238432138802, guid: 29275473dc42c1a499187925872e54cb, type: 3}
+  playerIdle: {fileID: -3100369314251171874, guid: 12e52e465ed793a4d801955e9f964a82, type: 3}
+  playerWalk: {fileID: 1657602633327794031, guid: 8269a9f8cf495034c817722ac21f309f, type: 3}
+  playerRun: {fileID: 6564411413370888346, guid: 16114d403eabb53438de032c6f0d1deb, type: 3}
+  playerJump: {fileID: -2702400367771620057, guid: 063aa479676c4084ebf187660ca0a7b8, type: 3}
+  playerHeight: 1.8
+  enemyModel: {fileID: 8720901373220355741, guid: 2fc773a5e63399340957bc7dcff6b22e, type: 3}
+  enemyIdle: {fileID: -3100369314251171874, guid: 12e52e465ed793a4d801955e9f964a82, type: 3}
+  enemyWalk: {fileID: 1657602633327794031, guid: 8269a9f8cf495034c817722ac21f309f, type: 3}
+  enemyRun: {fileID: 6564411413370888346, guid: 16114d403eabb53438de032c6f0d1deb, type: 3}
+  enemyDie: {fileID: 0}
+  extraEnemyModels:
+  - {fileID: 2333246135476635899, guid: bae3b6da9f558a04994badd5424cbd6f, type: 3}
+  - {fileID: 5855111971934593989, guid: e521c341614c4fb488626afcd4a7bac8, type: 3}
+  enemyHeight: 1.9
+  shootClip: {fileID: 0}
+  impactClip: {fileID: 0}
+  obstacleHitClip: {fileID: 0}
+  obstacleDestroyClip: {fileID: 0}
+  enemyDeathClip: {fileID: 0}
+  enemyAttackClip: {fileID: 0}
+  playerHurtClip: {fileID: 0}
+  jumpClip: {fileID: 0}
+  gameOverClip: {fileID: 0}
+  levelCompleteClip: {fileID: 0}
+  muzzleFx: {fileID: 0}
+  impactFx: {fileID: 0}
+  obstacleHitFx: {fileID: 0}
+  obstacleDestroyFx: {fileID: 0}
+  enemyHitFx: {fileID: 0}
+  enemyDeathFx: {fileID: 0}
+  healthBarPrefab: {fileID: 1825481033360878, guid: 5eefba205a58c8c4a937c97b87c185a3, type: 3}
+  lowHealthClip: {fileID: 8300000, guid: 349a5d092ededeb43a683783cb5ea234, type: 3}
+  obstaclePoints: 50
+  showForceFields: 1
+  restartFromFirstLevel: 0
+  level1:
+    sceneName: Nivel1
+    displayName: Nivel 1 - Isla
+    platformPrefabs:
+    - {fileID: 1378172779303584491, guid: fd2de4bd876f4ac4980370e624362931, type: 3}
+    - {fileID: 2608841036029801178, guid: 9d96437b1954fd74c84a5e1999bb2cb1, type: 3}
+    arenaPlatformPrefabs:
+    - {fileID: 916917378494744782, guid: 98f5378049f9b5745a77677f581b32b1, type: 3}
+    platformUndersidePrefabs:
+    - {fileID: 5275652781249614370, guid: cfb04594231799d4092ee0064447ce94, type: 3}
+    flipUnderside: 1
+    undersideScale: 1
+    obstaclePrefabs:
+    - {fileID: 5129442236857904303, guid: e37d55d9adae8724c9dcf1dff5b67578, type: 3}
+    - {fileID: 2508803079818082220, guid: 616fdaa7dbff40e4f91c695be15f9f4f, type: 3}
+    - {fileID: 8014036971784306386, guid: c65426a375c90574a95eaaf4840e9481, type: 3}
+    strongObstaclePrefabs:
+    - {fileID: 7779381877309823848, guid: 2f6c4572e07a60b43b00e1c4f489a806, type: 3}
+    decorationPrefabs:
+    - {fileID: 3713104444964819695, guid: 2f3f7d4927009b84583c02fcbc509217, type: 3}
+    - {fileID: 6698533136370866307, guid: 44b00c7db33473946ad48053b41e081f, type: 3}
+    - {fileID: 907737577407192764, guid: 3c94a574020d3de429d0c295b3a83db4, type: 3}
+    - {fileID: 8583780524957933453, guid: 5fbfbee0f9885764383291c4c5e18668, type: 3}
+    - {fileID: 374151818356740834, guid: 0c837400ef1130c4196d20ee30637d9c, type: 3}
+    backgroundPrefabs:
+    - {fileID: 5275652781249614370, guid: cfb04594231799d4092ee0064447ce94, type: 3}
+    skybox: {fileID: 0}
+    music: {fileID: 0}
+    colliderMode: 0
+    surfaceOffset: 0
+    thicknessRange: {x: 0.6, y: 4}
+    skyTint: {r: 0.46, g: 0.52, b: 0.6, a: 1}
+    skyGround: {r: 0.42, g: 0.55, b: 0.72, a: 1}
+    skyExposure: 1.25
+    skyThickness: 0.85
+    sunColor: {r: 1, g: 0.93, b: 0.8, a: 1}
+    sunIntensity: 1.4
+    sunRotation: {x: 42, y: -35, z: 0}
+    ambientSky: {r: 0.55, g: 0.65, b: 0.85, a: 1}
+    ambientEquator: {r: 0.45, g: 0.45, b: 0.5, a: 1}
+    ambientGround: {r: 0.25, g: 0.22, b: 0.25, a: 1}
+    fogColor: {r: 0.62, g: 0.74, b: 0.9, a: 1}
+    fogDensity: 0.004
+    accentColor: {r: 0.3, g: 0.85, b: 1, a: 1}
+    beamColor: {r: 0.25, g: 0.9, b: 1, a: 1}
+    accentLights: 0
+    bloomIntensity: 0.8
+    colorFilter: {r: 1, g: 1, b: 1, a: 1}
+    enemyHealth: 3
+    enemyChaseSpeed: 3
+    enemyDamage: 10
+    enemyDetection: 20
+    fallbackPlatformColor: {r: 0.45, g: 0.38, b: 0.32, a: 1}
+    fallbackTopColor: {r: 0.3, g: 0.6, b: 0.3, a: 1}
+    fallbackObstacleColor: {r: 0.55, g: 0.35, b: 0.2, a: 1}
+  level2:
+    sceneName: Nivel2
+    displayName: Nivel 2 - Espacio
+    platformPrefabs:
+    - {fileID: 197208, guid: a185d2c8149cc7d45a8bc91951812dc1, type: 3}
+    - {fileID: 138158, guid: 6c7bfc57a0f70db46b9b83dddca510e1, type: 3}
+    - {fileID: 146124, guid: 6812e31ceb91fc04da03973c6b1054cd, type: 3}
+    - {fileID: 155444, guid: d4c686e5f86722a409d1d35154c22d14, type: 3}
+    arenaPlatformPrefabs:
+    - {fileID: 106282, guid: 548a40efc092c6f408cc4d1691b171cc, type: 3}
+    platformUndersidePrefabs:
+    - {fileID: 111612, guid: b09ac1c0cceeaae479323b022bfe74b1, type: 3}
+    flipUnderside: 0
+    undersideScale: 0.8
+    obstaclePrefabs:
+    - {fileID: 155844, guid: 6456a4784f31cab439d29b7e3bb286a4, type: 3}
+    - {fileID: 195630, guid: 857b9bcf7311f5a49b829c4fd3cc791f, type: 3}
+    - {fileID: 139876, guid: 98f508b556c380a4e89204f95af2d3da, type: 3}
+    - {fileID: 186660, guid: 914595d46f531e44f8b35cd1232a0750, type: 3}
+    strongObstaclePrefabs:
+    - {fileID: 115324, guid: 820591594dcfa124d8a9c5d016d6c22c, type: 3}
+    - {fileID: 141970, guid: ac7a01ca06ca9044eb15b32cb7a936f8, type: 3}
+    decorationPrefabs:
+    - {fileID: 198716, guid: 83a919b0e630c394780833b59a51ab4f, type: 3}
+    - {fileID: 129894, guid: a4b101bd1cf6bc9478190c1aa0f3d52e, type: 3}
+    - {fileID: 188452, guid: d78f2ba16003e6e4681b4702d6dcb72e, type: 3}
+    - {fileID: 116326, guid: 82c3b8fcabff82d4787f83e992e386df, type: 3}
+    - {fileID: 189446, guid: 1759eacdee08e12408d757d50755a6d0, type: 3}
+    - {fileID: 126208, guid: 736d23d832d564c42a6b81c9fefb19bb, type: 3}
+    backgroundPrefabs:
+    - {fileID: 171142, guid: 3705bd4c1b398ea4ba0413ef903772cc, type: 3}
+    - {fileID: 140976, guid: 5f8552cfeac0c29428f4d3d1362bacae, type: 3}
+    - {fileID: 189006, guid: e15141fc92cd7b947a0d7d838f1ffb48, type: 3}
+    - {fileID: 133022, guid: 888614259d2d71142a4ba0b538e54caf, type: 3}
+    - {fileID: 195924, guid: 77c6276b63956c9439d917f842b9eeb0, type: 3}
+    skybox: {fileID: 0}
+    music: {fileID: 0}
+    colliderMode: 0
+    surfaceOffset: 0
+    thicknessRange: {x: 0.6, y: 4}
+    skyTint: {r: 0.55, g: 0.35, b: 0.75, a: 1}
+    skyGround: {r: 0.16, g: 0.09, b: 0.26, a: 1}
+    skyExposure: 0.8
+    skyThickness: 0.6
+    sunColor: {r: 1, g: 0.62, b: 0.72, a: 1}
+    sunIntensity: 1
+    sunRotation: {x: 15, y: 140, z: 0}
+    ambientSky: {r: 0.45, g: 0.36, b: 0.68, a: 1}
+    ambientEquator: {r: 0.36, g: 0.24, b: 0.45, a: 1}
+    ambientGround: {r: 0.14, g: 0.09, b: 0.2, a: 1}
+    fogColor: {r: 0.3, g: 0.18, b: 0.38, a: 1}
+    fogDensity: 0.006
+    accentColor: {r: 0.25, g: 0.9, b: 1, a: 1}
+    beamColor: {r: 1, g: 0.35, b: 0.2, a: 1}
+    accentLights: 1
+    bloomIntensity: 1.3
+    colorFilter: {r: 0.95, g: 0.9, b: 1, a: 1}
+    enemyHealth: 4
+    enemyChaseSpeed: 3.8
+    enemyDamage: 12
+    enemyDetection: 24
+    fallbackPlatformColor: {r: 0.25, g: 0.27, b: 0.35, a: 1}
+    fallbackTopColor: {r: 0.2, g: 0.75, b: 0.85, a: 1}
+    fallbackObstacleColor: {r: 0.45, g: 0.2, b: 0.5, a: 1}
